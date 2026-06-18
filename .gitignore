@@ -1,0 +1,6 @@
+venv/
+dataset/
+static/uploads/
+
+*.keras
+*.h5
